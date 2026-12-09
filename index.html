@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KUAF Universiteti — Kelajak Shu Yerdan Boshlanadi</title>
+    <!-- Font Awesome Ikonkalari -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="stayl.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigatsiya -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>KUAF <span>UNIV</span></span>
+            </a>
+            <nav class="nav-menu" id="navMenu" aria-label="Asosiy navigatsiya">
+                <a href="#home" class="nav-link active">Bosh sahifa</a>
+                <a href="#about" class="nav-link">Biz haqimizda</a>
+                <a href="#programs" class="nav-link">Yo'nalishlar</a>
+                <a href="#admission" class="nav-link">Qabul 2026</a>
+                <a href="#news" class="nav-link">Yangiliklar</a>
+                <a href="#contact" class="nav-link">Aloqa</a>
+            </nav>
+            <div class="nav-actions">
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Qora rejimni yoqish" title="Oq / Qora rejim">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <button type="button" class="btn btn-primary" onclick="openModal()">Hujjat topshirish</button>
+                <button type="button" class="hamburger" id="hamburger" aria-label="Menyuni ochish"
+                    aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Seksiya -->
+    <section class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge"><i class="fa-solid fa-star"></i> O'zbekistonda Yetakchi Universitet</span>
+                <h1>Kelajak Texnologiyalari va Ta'lim Markazi</h1>
+                <p>Zamonaviy bilimlarni egallang, amaliy ko'nikmalarga ega bo'ling va xalqaro miqyosdagi mutaxassislarga
+                    aylaning.</p>
+                <div class="hero-btns">
+                    <a href="#programs" class="btn btn-primary">Yo'nalishlarni ko'rish</a>
+                    <button type="button" class="btn btn-outline" onclick="openTourModal()">
+                        <i class="fa-solid fa-circle-play"></i> Virtual Tur
+                    </button>
+                </div>
+            </div>
+            <div class="hero-card">
+                <div class="card-glass">
+                    <i class="fa-solid fa-rocket card-icon"></i>
+                    <h3>Qabul 2026 Boshlandi</h3>
+                    <p>Onlayn ariza topshiring va 60% gacha bo'lgan grant hamda chegirma imkoniyatini qo'lga kiriting!
+                    </p>
+                    <div class="hero-card-highlights">
+                        <span><i class="fa-solid fa-circle-check"></i> Tezkor ko'rib chiqish</span>
+                        <span><i class="fa-solid fa-circle-check"></i> 2+2 Xalqaro dastur</span>
+                    </div>
+                    <button type="button" class="btn btn-primary btn-full" onclick="openModal()">Hozir ariza
+                        bering</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statistika Seksiya -->
+    <section class="stats" aria-label="Universitet statistikasi">
+        <div class="stats-grid">
+            <div class="stat-card">
+                <h2 class="counter" data-target="15000" data-suffix="+">0</h2>
+                <p>Talabalar soni</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="45" data-suffix="+">0</h2>
+                <p>Bakalavr va Magistr yo'nalishlari</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="120" data-suffix="+">0</h2>
+                <p>Xalqaro hamkor universitetlar</p>
+            </div>
+            <div class="stat-card">
+                <h2 class="counter" data-target="95" data-suffix="%">0</h2>
+                <p>Bitiruvchilar ish bilan ta'minlanishi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Biz haqimizda -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-img">
+                <div class="img-box">
+                    <img src="./img/img/photo_2026-11-09_23-46-52.jpg" alt="Kokand University Andijon Filiali binosi">
+                    <div class="img-caption-badge">
+                        <i class="fa-solid fa-building-columns"></i>
+                        <span>KUAF Kampusi — Andijon</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="sub-title">BIZ HAQIMIZDA</span>
+                <h2>Sifatli ta'lim va amaliyot uyg'unligi</h2>
+                <p>KUAF Universiteti — talabalarga jahon standartlariga mos ta'lim berish, innovatsion tadqiqotlarni
+                    qo'llab-quvvatlash va yetakchi mutaxassislarni tayyorlashni maqsad qilgan maskan.</p>
+                <ul class="about-list">
+                    <li><i class="fa-solid fa-check-circle"></i> Zamonaviy laboratoriyalar va IT markazlar</li>
+                    <li><i class="fa-solid fa-check-circle"></i> Xalqaro sertifikatga ega professor-o'qituvchilar</li>
+                    <li><i class="fa-solid fa-check-circle"></i> AQSh va Yevropa universitetlari bilan almashinuv
+                        dasturlari</li>
+                </ul>
+                <button type="button" class="btn btn-secondary-light" onclick="openTourModal()">
+                    <i class="fa-solid fa-vr-cardboard"></i> Kampus bo'ylab virtual tur
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ta'lim Yo'nalishlari (Filter va Qidiruv bilan) -->
+    <section class="programs" id="programs">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">YO'NALISHLAR</span>
+                <h2>Bizning Ta'lim Dasturlarimiz</h2>
+                <p>O'zingizga mos zamonaviy kasb yo'nalishini tanlang va darhol ariza yuboring.</p>
+            </div>
+
+            <div class="programs-toolbar">
+                <div class="filter-buttons">
+                    <button type="button" class="filter-btn active" data-filter="all">Barchasi</button>
+                    <button type="button" class="filter-btn" data-filter="it">IT va Texnologiyalar</button>
+                    <button type="button" class="filter-btn" data-filter="biznes">Iqtisod va Biznes</button>
+                    <button type="button" class="filter-btn" data-filter="muhandislik">Muhandislik</button>
+                </div>
+                <div class="program-search-wrap">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="search" id="programSearch" placeholder="Yo'nalish nomini qidiring..."
+                        aria-label="Yo'nalishlarni qidirish">
+                </div>
+            </div>
+
+            <div class="programs-grid">
+                <!-- Card 1 -->
+                <div class="program-card" data-category="it">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Dasturiy Ta'minot Muhandisligi</h3>
+                        <p>Web, mobil va sun'iy intellekt dasturlarini yaratish bo'yicha mukammal amaliy bilimlar
+                            o'rgatiladi.</p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('software')">Topshirish</button>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="program-card" data-category="biznes">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-chart-line"></i></div>
+                        <h3>Xalqaro Biznes va Moliya</h3>
+                        <p>Bozor tahlili, investitsiyalar hamda zamonaviy biznes boshqaruvi va korporativ moliya
+                            prinsiplari.</p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('biznes')">Topshirish</button>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="program-card" data-category="muhandislik">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-bolt"></i></div>
+                        <h3>Elektr Muhandisligi va Avtomatlashtirish</h3>
+                        <p>Zamonaviy mikrosxemalar, energetika tizimlari hamda sanoat avtomatizatsiyasi texnologiyalari.
+                        </p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('muhandislik')">Topshirish</button>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="program-card" data-category="it">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                        <h3>Kiberxavfsizlik</h3>
+                        <p>Tizimlar xavfsizligi, tarmoq himoyasi, axloqiy xakerlik va ma'lumotlarni muhofaza qilish
+                            texnologiyalari.</p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('cyber')">Topshirish</button>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div class="program-card" data-category="biznes">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                        <h3>Raqamli Marketing</h3>
+                        <p>SMM, SEO, brend strategiyalari, analitika va maqsadli reklama mexanizmlari.</p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('marketing')">Topshirish</button>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div class="program-card" data-category="muhandislik">
+                    <div>
+                        <div class="program-icon"><i class="fa-solid fa-robot"></i></div>
+                        <h3>Robototexnika va Mechatronika</h3>
+                        <p>Aqlli qurilmalar, sensor tizimlari va avtomatlashtirilgan robot majmualarini loyihalash.</p>
+                    </div>
+                    <div class="program-footer">
+                        <span class="duration"><i class="fa-regular fa-clock"></i> 4 yil (Bakalavr)</span>
+                        <button type="button" class="btn btn-sm btn-secondary-light"
+                            onclick="openModal('robototexnika')">Topshirish</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="programs-empty" id="programsEmpty">
+                <p>Qidiruv bo'yicha yo'nalish topilmadi.</p>
+                <button type="button" class="btn btn-sm btn-primary" id="resetFilterBtn"
+                    style="margin-top: 12px;">Barchasini ko'rsatish</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Qabul 2026 & Grant Kalkulyatori -->
+    <section class="admission" id="admission">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">QABUL 2026</span>
+                <h2>Talaba Bo'lishning 4 Oddiy Qadami</h2>
+                <p>Qabul jarayoni to'liq raqamlashtirilgan. Quyida bosqichlar va taxminiy grant kalkulyatori bilan
+                    tanishing.</p>
+            </div>
+
+            <div class="admission-grid">
+                <div class="steps-list">
+                    <div class="step-card">
+                        <div class="step-number">1</div>
+                        <div>
+                            <h3>Onlayn ariza topshirish</h3>
+                            <p>Sayt orqali ism-sharifingiz, telefon raqamingiz va tanlagan yo'nalishingizni 1 daqiqada
+                                yuboring.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">2</div>
+                        <div>
+                            <h3>Kirish imtihoni yoki suhbat</h3>
+                            <p>Belgilangan sanada test sinovi topshiring. DTM bali yoki IELTS/SAT sertifikati bilan
+                                imtiyozga ega bo'ling.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">3</div>
+                        <div>
+                            <h3>Grant va chegirma natijalari</h3>
+                            <p>Yuqori ball to'plagan abituriyentlarga 10% dan 60% gacha o'qish to'lovidan chegirma va
+                                grantlar beriladi.</p>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-number">4</div>
+                        <div>
+                            <h3>Shartnoma va o'qishni boshlash</h3>
+                            <p>Elektron shartnomani rasmiylashtiring va 2026-yil kuzgi semestrdan zamonaviy kampusda
+                                tahsilni boshlang.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-card">
+                    <h3>Grant va Kontrakt Kalkulyatori</h3>
+                    <p class="calculator-subtitle">Ball va sertifikatingiz asosida yillik taxminiy to'lovni hisoblang.
+                    </p>
+
+                    <div class="form-group">
+                        <label for="calcProgram">Ta'lim yo'nalishi</label>
+                        <select id="calcProgram">
+                            <option value="software">Dasturiy Ta'minot Muhandisligi</option>
+                            <option value="cyber">Kiberxavfsizlik</option>
+                            <option value="biznes">Xalqaro Biznes va Moliya</option>
+                            <option value="marketing">Raqamli Marketing</option>
+                            <option value="muhandislik">Elektr Muhandisligi</option>
+                            <option value="robototexnika">Robototexnika va Mechatronika</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="calcMode">Ta'lim shakli</label>
+                        <select id="calcMode">
+                            <option value="kunduzgi">Kunduzgi ta'lim</option>
+                            <option value="sirtqi">Sirtqi ta'lim</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="calcScore">Kirish / DTM bali: <strong id="calcScoreValue">140 ball</strong></label>
+                        <input type="range" id="calcScore" min="60" max="189" value="140">
+                    </div>
+
+                    <div class="form-group" style="display: flex; align-items: center; gap: 10px;">
+                        <input type="checkbox" id="calcIelts" style="width: auto;">
+                        <label for="calcIelts" style="margin-bottom: 0; cursor: pointer;">IELTS 6.0+ yoki xalqaro IT
+                            sertifikatim bor (+10%)</label>
+                    </div>
+
+                    <div class="calc-result">
+                        <div class="calc-result-item">
+                            <span>Taxminiy grant / chegirma</span>
+                            <strong id="calcGrantResult">20% chegirma</strong>
+                        </div>
+                        <div class="calc-result-item">
+                            <span>Yillik kontrakt (taxminiy)</span>
+                            <strong id="calcTuitionResult">14 800 000 so'm</strong>
+                        </div>
+                    </div>
+
+                    <p class="calc-note">* Ko'rsatkichlar taxminiy ma'lumot uchun mo'ljallangan, yakuniy summa qabul
+                        komissiyasi tomonidan tasdiqlanadi.</p>
+                    <button type="button" class="btn btn-primary btn-full" id="calcApplyBtn">Ushbu yo'nalishga ariza
+                        berish</button>
+                </div>
+            </div>
+
+            <!-- Ko'p so'raladigan savollar -->
+            <div class="faq-wrap">
+                <h3>Ko'p So'raladigan Savollar</h3>
+                <div class="faq-grid">
+                    <div class="faq-item open">
+                        <button type="button" class="faq-question" aria-expanded="true">
+                            <span>Qabul uchun qanday hujjatlar kerak bo'ladi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Pasport yoki ID-karta nusxasi, attestat yoki diplom (ilova bilan) hamda 3x4 o'lchamdagi
+                            elektron fotosurat talab etiladi. Boshlang'ich bosqichda faqat onlayn ariza yetarli.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>DTM bali bilan imtihonsiz kirish mumkinmi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Ha, 2026-yilgi DTM natijangiz belgilangan o'tish balidan yuqori bo'lsa, qo'shimcha test
+                            topshirmasdan to'g'ridan-to'g'ri talabalikka tavsiya etilasiz.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Talabalar yotoqxonasi mavjudmi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Ha, boshqa viloyatlardan kelgan talabalar uchun zamonaviy, Wi-Fi va o'quv xonalari bilan
+                            ta'minlangan talabalar turar joyi ajratiladi.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>O'qish qaysi tillarda olib boriladi?</span>
+                            <i class="fa-solid fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer">
+                            Barcha yo'nalishlar bo'yicha o'zbek, rus va ingliz guruhlari mavjud. 2+2 qo'shma dasturlar
+                            ingliz tilida olib boriladi.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Yangiliklar -->
+    <section class="news" id="news">
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">YANGILIKLAR</span>
+                <h2>Universitet Hayotidan So'nggi Yangiliklar</h2>
+            </div>
+            <div class="news-grid">
+                <article class="news-card">
+                    <div class="news-thumb">
+                        <img src="./img/news-hackathon.svg" alt="Xalqaro Hakaton g'oliblari">
+                        <span class="news-tag">Yutuqlar</span>
+                    </div>
+                    <div class="news-content">
+                        <span class="date"><i class="fa-regular fa-calendar"></i> 12 Oktyabr, 2026</span>
+                        <h3>Xalqaro Hakaton Musobaqasida Talabalarimiz G'olib Bo'lishdi</h3>
+                        <p>IT yo'nalishi talabalari tuzgan sun'iy intellekt loyihasi 80 dan ortiq jamoa orasida
+                            1-o'rinni egalladi...</p>
+                        <button type="button" class="news-read-btn" data-news="hackathon">
+                            Batafsil o'qish <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+                <article class="news-card">
+                    <div class="news-thumb">
+                        <img src="./img/news-partnership.svg" alt="AQSh universiteti bilan hamkorlik memorandumi">
+                        <span class="news-tag">Xalqaro Aloqalar</span>
+                    </div>
+                    <div class="news-content">
+                        <span class="date"><i class="fa-regular fa-calendar"></i> 05 Oktyabr, 2026</span>
+                        <h3>AQSh Universiteti Bilan Hamkorlik Memorandumi Imzolandi</h3>
+                        <p>Endilikda talabalarimiz 2+2 dasturi asosida ikki tomonlama xalqaro diplom olishlari mumkin...
+                        </p>
+                        <button type="button" class="news-read-btn" data-news="partnership">
+                            Batafsil o'qish <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-about">
+                <a href="#home" class="logo footer-logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>KUAF <span>UNIV</span></span>
+                </a>
+                <p>Kelajak mutaxassislarini tayyorlaydigan zamonaviy ta'lim maskani.</p>
+                <div class="socials">
+                    <a href="#" class="demo-social" data-network="Telegram" aria-label="Telegram"><i
+                            class="fa-brands fa-telegram"></i></a>
+                    <a href="#" class="demo-social" data-network="Instagram" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="demo-social" data-network="YouTube" aria-label="YouTube"><i
+                            class="fa-brands fa-youtube"></i></a>
+                    <a href="#" class="demo-social" data-network="Facebook" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Tezkor Havolalar</h4>
+                <ul>
+                    <li><a href="#about">Biz haqimizda</a></li>
+                    <li><a href="#programs">Yo'nalishlar</a></li>
+                    <li><a href="#admission">Qabul komissiyasi</a></li>
+                    <li><a href="#news">Yangiliklar</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Aloqa Ma'lumotlari</h4>
+                <p><i class="fa-solid fa-location-dot"></i> Andijon sh., Bobirshoh ko'chasi 81-uy</p>
+                <p><i class="fa-solid fa-phone"></i> <a href="tel:+998712000000">+998 (71) 200-00-00</a></p>
+                <p><i class="fa-solid fa-envelope"></i> <a href="mailto:info@kuafuniv.uz">info@kuafuniv.uz</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 KUAF Universiteti. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- Modal Oyna (Onlayn Ariza Uchun) -->
+    <div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+        <div class="modal" role="dialog" aria-modal="true" aria-labelledby="applyModalTitle">
+            <button type="button" class="close-btn" onclick="closeModal()" aria-label="Yopish">&times;</button>
+            <h3 id="applyModalTitle">Hujjat Topshirish</h3>
+            <p class="modal-subtitle">Ma'lumotlaringizni kiriting va qabul bo'limi siz bilan bog'lanadi.</p>
+
+            <form id="applicationForm" onsubmit="handleFormSubmit(event)" novalidate>
+                <div class="form-group">
+                    <label for="applicantName">F.I.SH.</label>
+                    <input type="text" id="applicantName" placeholder="Ism va familiyangiz" required>
+                </div>
+                <div class="form-group">
+                    <label for="applicantPhone">Telefon raqamingiz</label>
+                    <input type="tel" id="applicantPhone" placeholder="+998 90 123 45 67" required>
+                </div>
+                <div class="form-group">
+                    <label for="programSelect">Yo'nalishni tanlang</label>
+                    <select id="programSelect" required>
+                        <option value="">Tanlang...</option>
+                        <option value="software">Dasturiy Ta'minot Muhandisligi</option>
+                        <option value="cyber">Kiberxavfsizlik</option>
+                        <option value="biznes">Xalqaro Biznes va Moliya</option>
+                        <option value="marketing">Raqamli Marketing</option>
+                        <option value="muhandislik">Elektr Muhandisligi va Avtomatlashtirish</option>
+                        <option value="robototexnika">Robototexnika va Mechatronika</option>
+                    </select>
+                </div>
+                <div class="form-error" id="formError" role="alert"></div>
+                <button type="submit" class="btn btn-primary btn-full">Yuborish</button>
+            </form>
+
+            <div class="application-success" id="applicationSuccess">
+                <div class="success-icon"><i class="fa-solid fa-check"></i></div>
+                <h4>Arizangiz qabul qilindi!</h4>
+                <p style="color: var(--text-muted); font-size: 14px; margin-top: 6px;">
+                    Qabul bo'limi mutaxassisi tez orada siz bilan bog'lanadi. Ariza raqamingizni saqlab qo'ying:
+                </p>
+                <div class="application-ref" id="applicationRef">KUAF-2026-0000</div>
+                <button type="button" class="btn btn-primary btn-full" onclick="closeModal()">Yopish</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Virtual Tur Modal -->
+    <div class="modal-overlay" id="tourModal" aria-hidden="true">
+        <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="tourModalTitle">
+            <button type="button" class="close-btn" onclick="closeAllModals()" aria-label="Yopish">&times;</button>
+            <h3 id="tourModalTitle">Kampus Bo'ylab Virtual Tur</h3>
+            <p class="modal-subtitle">KUAF Universitetining zamonaviy infratuzilmasi bilan tanishing.</p>
+
+            <div class="tour-tabs">
+                <button type="button" class="tour-tab active" data-zone="campus">Asosiy Bino</button>
+                <button type="button" class="tour-tab" data-zone="itlab">IT Laboratoriya</button>
+                <button type="button" class="tour-tab" data-zone="global">Xalqaro Markaz</button>
+            </div>
+
+            <div class="tour-preview">
+                <img id="tourImg" src="./img/img/photo_2026-11-09_23-46-52.jpg" alt="Asosiy O'quv Binosi">
+                <h4 id="tourTitle">Asosiy O'quv Binosi — Andijon Kampusi</h4>
+                <p id="tourDesc">Zamonaviy arxitektura asosida qurilgan 6 qavatli bosh bino: keng auditoriyalar,
+                    konferensiya zallari, talabalar markazi va dam olish maskanlari bilan jihozlangan.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Yangilik Batafsil Modal -->
+    <div class="modal-overlay" id="newsModal" aria-hidden="true">
+        <div class="modal modal-lg" role="dialog" aria-modal="true" aria-labelledby="newsModalTitle">
+            <button type="button" class="close-btn" onclick="closeAllModals()" aria-label="Yopish">&times;</button>
+            <img id="newsModalImg" class="news-modal-img" src="" alt="Yangilik rasmi">
+            <div class="news-modal-meta" id="newsModalMeta"></div>
+            <h3 id="newsModalTitle"></h3>
+            <p class="news-modal-body" id="newsModalBody"></p>
+            <button type="button" class="btn btn-primary" onclick="closeAllModals(); openModal();">Qabulga ariza
+                topshirish</button>
+        </div>
+    </div>
+
+    <!-- Toast xabarnoma -->
+    <div class="toast" id="toast" role="status" aria-live="polite">
+        <i class="fa-solid fa-circle-check"></i>
+        <span id="toastText">Xabar</span>
+    </div>
+
+    <!-- Tepaga qaytish tugmasi -->
+    <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Tepaga qaytish">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
